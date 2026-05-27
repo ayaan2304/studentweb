@@ -1,0 +1,16 @@
+{
+  "name": "webpage",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "http-server . -p 3000 -c-1",
+    "mirror": "node mirror-assets.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Local mirror clone of concept-it-company.webflow.io",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
